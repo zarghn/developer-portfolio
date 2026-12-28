@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-lab-bg: #0b0f13;
+  --color-lab-panel: #12171c;
+  --color-lab-panel-hi: #181f26;
+  --color-lab-accent: #7fc8d6;
+  --color-lab-text: #eef3f5;
+  --color-lab-muted: #9eb0b9;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background-color: var(--color-lab-bg);
+    color: var(--color-lab-text);
+    font-family: var(--font-sans);
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  :where(button, a, input, summary, [tabindex]):focus-visible {
+    outline: 2px solid color-mix(in srgb, var(--color-lab-accent) 85%, white);
+    outline-offset: 2px;
+  }
+}
+
+.lab-surface {
+  background: linear-gradient(155deg, rgba(24, 30, 35, 0.95), rgba(14, 18, 22, 0.98));
+  border: 1px solid rgba(196, 212, 220, 0.16);
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.055);
+}
+
+.lab-surface-hover {
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.22s ease,
+    transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lab-surface-hover:hover {
+  border-color: rgba(127, 200, 214, 0.48);
+  box-shadow:
+    0 16px 36px rgba(0, 0, 0, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.09);
+}
+
+.lab-subcard {
+  background: rgba(255, 255, 255, 0.032);
+  border: 1px solid rgba(196, 212, 220, 0.11);
+}
+
+.spotlight-card {
+  position: relative;
+  isolation: isolate;
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(
+    180px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgba(127, 200, 214, 0.12),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+.spotlight-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.window-scroll {
+  overflow-y: auto;
+  overflow-x: clip;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(196, 212, 220, 0.28) transparent;
+}
+
+.window-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.window-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.window-scroll::-webkit-scrollbar-thumb {
+  background: rgba(196, 212, 220, 0.24);
+  border-radius: 999px;
+}
+
+@keyframes slow-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse-bar {
+  0%,
+  100% {
+    transform: scaleY(0.42);
+    opacity: 0.48;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 0.95;
+  }
+}
+
+@keyframes scan-line {
+  0%,
+  12% {
+    transform: translateY(-20%);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.65;
+  }
+  80% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateY(480%);
+    opacity: 0;
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 34s linear infinite;
+}
+
+.animate-pulse-bar {
+  animation: pulse-bar 1.8s ease-in-out infinite;
+}
+
+.animate-scan-line {
+  animation: scan-line 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
