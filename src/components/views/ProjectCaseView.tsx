@@ -65,6 +65,11 @@ export function ProjectCaseView({ project, onBack }: ProjectCaseViewProps) {
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
             )}
+            {project.links.sourceComingSoon && (
+              <span className="inline-flex items-center gap-2 rounded-lg border border-dashed border-white/25 bg-white/[0.04] px-4 py-2.5 font-mono text-xs font-semibold tracking-[0.08em] text-[#b4c6cf]">
+                GitHub: Coming soon
+              </span>
+            )}
             {project.links.live && (
               <a
                 href={project.links.live}
@@ -91,7 +96,7 @@ export function ProjectCaseView({ project, onBack }: ProjectCaseViewProps) {
           <img
             src={project.coverImage}
             alt={project.title}
-            className="h-full min-h-[280px] w-full object-cover object-top"
+            className="aspect-video h-full w-full bg-black object-contain"
           />
         </div>
       </section>

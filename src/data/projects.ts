@@ -20,7 +20,7 @@ export const projectsData: ProjectRecord[] = [
       'LLM APIs',
       'RAG',
     ],
-    coverImage: './images/projects/ai-workspace-cover.jpg',
+    coverImage: './images/projects/ai-knowledge-cover.jpg',
     gallery: [],
     highlights: [
       [
@@ -41,7 +41,7 @@ export const projectsData: ProjectRecord[] = [
       ],
     ],
     links: {
-      source: 'https://github.com/zarghn',
+      sourceComingSoon: true,
     },
   },
   {

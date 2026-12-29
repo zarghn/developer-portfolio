@@ -44,6 +44,7 @@ export interface ProjectRecord {
   links: {
     live?: string;
     source?: string;
+    sourceComingSoon?: boolean;
   };
   showHannibalCallout?: boolean;
 }

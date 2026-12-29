@@ -146,7 +146,7 @@ export function LabCanvas({ paused, resetSignal, onSelectModule }: LabCanvasProp
         >
           {isTouch
             ? 'Drag to look around · Use the menu below to explore'
-            : 'Scroll down to move forward · Scroll up to move back · Drag to look around · W A S D also work · Click any 3D screen or the dock below'}
+            : 'Scroll up to move forward, down to move back · Drag to look around'}
         </div>
       )}
     </>

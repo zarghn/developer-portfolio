@@ -146,19 +146,20 @@ export function WindowFrame({
 
           {children}
 
-          {/* Sticky back-to-top button */}
-          <button
-            type="button"
-            onClick={scrollToTop}
-            aria-label="Back to top"
-            className={`sticky bottom-3 left-full z-30 mt-4 ml-auto flex items-center gap-1.5 rounded-full border border-[#7fc8d6]/35 bg-[#10161b]/95 px-3 py-1.5 font-mono text-[10px] font-semibold tracking-[0.1em] text-[#dfe8ec] transition-all hover:border-[#7fc8d6]/70 hover:bg-[#19232b] ${
-              showTop ? 'opacity-100' : 'pointer-events-none opacity-0'
-            }`}
-          >
-            <ArrowUp className="h-3.5 w-3.5" />
-            TOP
-          </button>
         </div>
+
+        {/* Back to top */}
+        <button
+          type="button"
+          onClick={scrollToTop}
+          aria-label="Back to top"
+          title="Back to top"
+          className={`absolute right-3 bottom-3 z-40 grid h-10 w-10 place-items-center rounded-md border border-white/20 bg-white/10 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.2),0_8px_24px_rgba(0,0,0,0.4)] backdrop-blur-xl transition-all duration-200 hover:border-[#7fc8d6]/70 hover:bg-[#7fc8d6]/20 ${
+            showTop ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-2 opacity-0'
+          }`}
+        >
+          <ArrowUp className="h-4 w-4" />
+        </button>
       </motion.section>
     </motion.div>
   );
