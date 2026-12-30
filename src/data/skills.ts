@@ -118,7 +118,7 @@ export const skillDomains: SkillDomain[] = [
       { name: 'Playwright', level: 'In progress' },
       { name: 'Vitest', level: 'In progress' },
       { name: 'Lighthouse', level: 'Project experience' },
-      { name: '.NET', level: 'Project experience' },
+      { name: '.NET', level: 'Junior' },
       { name: 'Node.js', level: 'Working knowledge' },
       { name: 'PostgreSQL', level: 'Working knowledge' },
       { name: 'PHP', level: 'Production' },
@@ -212,7 +212,7 @@ export const engineeringKnowledge: KnowledgeTrack[] = [
     items: [
       'PostgreSQL & pgvector',
       'SQL & Relational Modeling',
-      '.NET (Mid-Level)',
+      '.NET (Junior)',
       'Node.js / Express / NestJS',
       'PHP & Admin Tooling',
       'Indexing & Relationships',
@@ -251,6 +251,7 @@ export function levelToSegments(level: SkillLevel): number {
     case 'Core foundation':
     case 'Project experience':
       return 4;
+    case 'Junior':
     case 'Working knowledge':
       return 3;
     case 'In progress':
@@ -317,8 +318,8 @@ const SKILL_NOTES: Record<string, { summary: string; tags: string[] }> = {
     tags: ['Web Vitals', 'Accessibility', 'Performance'],
   },
   '.net': {
-    summary: 'Mid-level .NET backend development—building structured APIs, business logic, and relational data layers.',
-    tags: ['Mid-Level', 'Backend', 'APIs'],
+    summary: 'Junior-level .NET backend development—building structured APIs, business logic, and relational data layers.',
+    tags: ['Junior', 'Backend', 'APIs'],
   },
   'openai api': {
     summary: 'Integrating chat completions, embeddings, and streaming responses with structured prompts and guardrails.',

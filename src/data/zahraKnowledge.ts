@@ -73,7 +73,7 @@ Projects & Creative Worlds:
 Tech Stack Pillars:
 - Core Interface: React, Next.js, TypeScript, Tailwind CSS.
 - Creative Experience: Three.js, GSAP, Motion, Rive (learning), Blender (plus React Three Fiber, Lenis).
-- Engineering: Vite, GitHub Actions, Playwright (in progress), Vitest (in progress), Lighthouse (plus .NET (mid-level), Node.js, PostgreSQL, PHP, REST/GraphQL, Docker, Clean Architecture, SOLID).
+- Engineering: Vite, GitHub Actions, Playwright (in progress), Vitest (in progress), Lighthouse (plus .NET (junior), Node.js, PostgreSQL, PHP, REST/GraphQL, Docker, Clean Architecture, SOLID).
 - Intelligence: OpenAI API, Vercel AI SDK, RAG (plus pgvector embeddings, streaming, evaluation checks).
 
 Links & Contact:
@@ -301,7 +301,7 @@ She's completely transparent about her workflow: AI assisted with ~30% of coding
 
 - **Core Interface:** React, Next.js, TypeScript, Tailwind CSS (plus JavaScript ES6+, Hooks, Context API, typed reducers).
 - **Creative Experience:** Three.js, GSAP, Motion, Rive *(learning)*, Blender (plus React Three Fiber, Lenis, Canvas API, Web Audio).
-- **Engineering:** Vite, GitHub Actions, Playwright *(in progress)*, Vitest *(in progress)*, Lighthouse — alongside .NET *(mid-level)*, Node.js, PostgreSQL, PHP, REST/GraphQL APIs, Docker, Clean Architecture, SOLID, debugging, and testing.
+- **Engineering:** Vite, GitHub Actions, Playwright *(in progress)*, Vitest *(in progress)*, Lighthouse — alongside .NET *(junior)*, Node.js, PostgreSQL, PHP, REST/GraphQL APIs, Docker, Clean Architecture, SOLID, debugging, and testing.
 - **Intelligence:** OpenAI API, Vercel AI SDK, RAG (plus pgvector embeddings, streaming UX, and evaluation checks).
 
 Click any node inside **Tech Stack** to see her honest experience level and real-world usage context.`,
@@ -309,7 +309,7 @@ Click any node inside **Tech Stack** to see her honest experience level and real
 
 - **Core Interface:** React، Next.js، TypeScript و Tailwind CSS (در کنار معماری کامپوننت و state تایپ‌شده).
 - **Creative Experience:** Three.js، GSAP، Motion، Rive *(در حال یادگیری)* و Blender (به‌علاوه React Three Fiber، Lenis، Canvas API و Web Audio).
-- **Engineering:** Vite، GitHub Actions، Playwright *(در حال توسعه)*، Vitest *(در حال توسعه)* و Lighthouse — در کنار .NET *(سطح میدلول)*، Node.js، PostgreSQL، PHP، REST/GraphQL، Docker، معماری تمیز، تست و دیباگ.
+- **Engineering:** Vite، GitHub Actions، Playwright *(در حال توسعه)*، Vitest *(در حال توسعه)* و Lighthouse — در کنار .NET *(سطح جونیور)*، Node.js، PostgreSQL، PHP، REST/GraphQL، Docker، معماری تمیز، تست و دیباگ.
 - **Intelligence:** OpenAI API، Vercel AI SDK و RAG (به‌همراه pgvector، استریم پاسخ‌ها و ارزیابی کیفیت).
 
 توی تب **Tech Stack** می‌تونی روی هر تکنولوژی کلیک کنی و سطح واقعی و کاربردش رو ببینی.`,

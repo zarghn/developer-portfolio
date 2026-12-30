@@ -6,7 +6,7 @@ export type SkillLevel =
   | 'Production'
   | 'Core foundation'
   | 'Project experience'
-  | 'Working knowledge'
+  | 'Junior' | 'Working knowledge'
   | 'In progress'
   | 'Learning';
 
