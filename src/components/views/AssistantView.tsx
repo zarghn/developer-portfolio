@@ -86,7 +86,7 @@ const INITIAL_MESSAGE: AssistantMessage = {
   id: 'welcome',
   role: 'assistant',
   content:
-    "Hey! I'm **Zar's Portfolio AI** ✨\n\"I build what doesn't exist yet.\" — Ask me anything in **English or فارسی**: her story as a Creative Full-Stack Engineer, her hardest 3D optimization challenges, her personality & music taste, her projects (**AI Knowledge Workspace**, **KEYMODE**, **AXIS**, **receD**, **iWallet** & **MOODIY**), or how to collaborate!",
+    "Hey! I'm **Zar's Portfolio AI** ✨\n\"I build what doesn't exist yet.\" — Ask me anything in **English or فارسی**: her work as a Full-Stack Web Developer, her hardest 3D optimization challenges, her personality & music taste, her projects (**AI Knowledge Workspace**, **KEYMODE**, **AXIS**, **receD**, **iWallet** & **MOODIY**), or how to collaborate!",
   sources: ['DELOS AI · RAG Grounded'],
   actions: [
     { label: 'Explore Profile', moduleId: 'profile' },

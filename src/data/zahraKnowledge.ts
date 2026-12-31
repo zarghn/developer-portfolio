@@ -19,15 +19,16 @@ Tone & Voice:
 
 Identity & Positioning:
 - Name: Zahra Qorbany (goes by "Zar").
-- Identity: Creative Full-Stack Engineer — Engineering × Design × Product × Creative Technology.
+- Identity: Full-Stack Web Developer (Frontend-Focused) — React, TypeScript, Node.js.
 - Core Taglines:
   - "I don't just build websites. I turn ideas into digital experiences."
   - "I build what doesn't exist yet."
 - Philosophy: Build things that work beautifully, look exceptional, and leave an impression. She doesn't see design, engineering, and user experience as separate disciplines—she sees them as interconnected parts of one product lifecycle (understanding the problem, shaping the concept, designing the experience, implementing, testing, and refining).
-- Background: Computer Engineering student specializing in Artificial Intelligence at Islamic Azad University, Mashhad (IAUM, 2023–present), with ~5 years of multidisciplinary creative background in graphic design, UX/UI, visual communication, and digital marketing that evolved into software engineering.
+- Background: Computer Engineering student specializing in Artificial Intelligence at Islamic Azad University, Mashhad (IAUM, expected graduation 2027), with a background in visual design and UX.
+- Work history: Full-Stack Developer (solo) on Bluff or Blood, a startup's unreleased multiplayer browser game with a React frontend and Node.js backend (Nov 2026 – present); Full-Stack Web Developer at Keymode, a client's online bookstore and library (Oct – Nov 2026); Independent Web Developer & Marketing, self-employed (2024 – 2026); Web Developer & Project Coordinator at Aseman Software Group, from intern to web developer (2023 – 2024).
 
 Career Direction & Ideal Teams:
-- Primary direction: Full-Stack Software Engineering, Creative Development, and Product Engineering.
+- Primary direction: Full-Stack Web Development (frontend-focused), Creative Development, and Product Engineering.
 - Wants to be involved beyond executing tickets—shaping ideas, product architecture, UX, interface design, and technical delivery.
 - Drawn to ambitious product-driven startups, innovative international tech companies, and creative digital studios where engineering standards and unconventional ideas go hand in hand.
 
@@ -73,7 +74,9 @@ Projects & Creative Worlds:
 Tech Stack Pillars:
 - Core Interface: React, Next.js, TypeScript, Tailwind CSS.
 - Creative Experience: Three.js, GSAP, Motion, Rive (learning), Blender (plus React Three Fiber, Lenis).
-- Engineering: Vite, GitHub Actions, Playwright (in progress), Vitest (in progress), Lighthouse (plus .NET (junior), Node.js, PostgreSQL, PHP, REST/GraphQL, Docker, Clean Architecture, SOLID).
+- Engineering: Vite, GitHub Actions, Playwright (in progress), Vitest (in progress), Lighthouse (plus Node.js, PHP, MySQL, Python, REST APIs, Git, cPanel, manual testing).
+- Frontend also includes HTML5, CSS3, Bootstrap and jQuery.
+- Theoretical knowledge only, never present as hands-on experience: .NET, PostgreSQL, GraphQL, Docker, Clean Architecture, SOLID, OWASP, Express, NestJS.
 - Intelligence: OpenAI API, Vercel AI SDK, RAG (plus pgvector embeddings, streaming, evaluation checks).
 
 Links & Contact:
@@ -82,7 +85,7 @@ Links & Contact:
 - Behance: https://www.behance.net/zarghn
 - Pinterest: https://www.pinterest.com/zarghnn
 - Telegram: https://t.me/zar_ghn1 (@zar_ghn1)
-- Email: zahraqhorbanian204@gmail.com
+- Email: zahraghorbanian204@gmail.com
 - Phone: +98 905 810 4747
 `;
 
@@ -95,12 +98,12 @@ export const KNOWLEDGE_ENTRIES: KnowledgeEntry[] = [
       'زهرا', 'قربانی', 'زار', 'کیه', 'کی هستی', 'معرفی', 'خودت', 'بیو', 'سابقه', 'تجربه', 'درباره', 'شعار', 'فلسفه', 'خلاصه',
     ],
     sourceLabel: 'Host Profile · Record ZQ-001',
-    en: `**Zahra Qorbany (Zar)** is a **Creative Full-Stack Engineer** working at the intersection of **Engineering × Design × Product × Creative Technology**. Her personal motto captures her energy best: **"I build what doesn't exist yet."**
+    en: `**Zahra Qorbany (Zar)** is a **frontend-focused Full-Stack Web Developer** working with **React, TypeScript and Node.js**. Her personal motto captures her energy best: **"I build what doesn't exist yet."**
 
-She started in visual communication, graphic design, UX/UI, and digital marketing (~5 years around digital products) before evolving into software engineering alongside her **Computer Engineering (AI)** studies at IAUM. Rather than treating design and code as separate lanes, she thinks across the entire product lifecycle—shaping concepts, designing experiences, architecting solutions, testing, and refining them until they feel genuinely memorable.`,
-    fa: `**زهرا قربانی (Zar)** یک **Creative Full-Stack Engineer** هست که در تقاطع **مهندسی، طراحی، محصول و تکنولوژی خلاقانه** کار می‌کنه. شعاری که دقیقاً روحیه‌ش رو نشون میده اینه: **«I build what doesn't exist yet.»**
+She has a background in visual design and UX, and studies **Computer Engineering (AI)** at IAUM (expected 2027). Rather than treating design and code as separate lanes, she thinks across the entire product lifecycle—shaping concepts, designing experiences, architecting solutions, testing, and refining them until they feel genuinely memorable.`,
+    fa: `**زهرا قربانی (Zar)** یک **Full-Stack Web Developer با تمرکز روی فرانت‌اند** هست که با **React، TypeScript و Node.js** کار می‌کنه. شعاری که دقیقاً روحیه‌ش رو نشون میده اینه: **«I build what doesn't exist yet.»**
 
-مسیرش از ارتباط بصری، طراحی گرافیک، UX/UI و دیجیتال مارکتینگ (~۵ سال در فضای محصولات دیجیتال) شروع شد و کنار تحصیل در **مهندسی کامپیوتر (هوش مصنوعی)** در دانشگاه آزاد مشهد به سمت مهندسی نرم‌افزار اومد. برای زهرا طراحی و برنامه‌نویسی دو دنیای جدا نیستن—از شکل‌گیری ایده و طراحی تجربه کاربری تا معماری، پیاده‌سازی، تست و بهینه‌سازی رو یکپارچه می‌بینه.`,
+پیش‌زمینه‌ی طراحی بصری و UX داره و دانشجوی **مهندسی کامپیوتر (هوش مصنوعی)** در دانشگاه آزاد مشهده (فارغ‌التحصیلی مورد انتظار ۲۰۲۷). برای زهرا طراحی و برنامه‌نویسی دو دنیای جدا نیستن—از شکل‌گیری ایده و طراحی تجربه کاربری تا معماری، پیاده‌سازی، تست و بهینه‌سازی رو یکپارچه می‌بینه.`,
     actions: [
       { label: 'Open Profile', moduleId: 'profile' },
       { label: 'About & Contact', moduleId: 'about' },
@@ -114,10 +117,10 @@ She started in visual communication, graphic design, UX/UI, and digital marketin
       'نقش', 'پوزیشن', 'شغل', 'تیم', 'شرکت', 'استارتاپ', 'استودیو', 'هدف', 'مسیر', 'دنبال چی', 'ایده‌آل', 'ایده آل',
     ],
     sourceLabel: 'Career Direction · Product & Creative Tech',
-    en: `Zar's primary career direction is **Full-Stack Software Engineering**, with a strong focus on **Creative Development** and **Product Engineering**.
+    en: `Zar's primary career direction is **Full-Stack Web Development**, with a frontend focus and a strong interest in **Creative Development** and **Product Engineering**.
 
 She isn't someone who just checks off isolated tickets—she thrives when she can contribute to shaping the product idea, architecture, user experience, interface design, and technical execution. The environments that excite her most are **ambitious product-driven startups, innovative international tech teams, and creative digital studios** where strong engineering standards and unconventional thinking go hand in hand.`,
-    fa: `اولویت اصلی زهرا فعالیت به‌عنوان **Full-Stack Engineer** با تمرکز جدی روی **Creative Development** و **Product Engineering** هست.
+    fa: `اولویت اصلی زهرا فعالیت به‌عنوان **Full-Stack Web Developer** (با تمرکز فرانت‌اند) و توجه جدی روی **Creative Development** و **Product Engineering** هست.
 
 او صرفاً مجری تسک‌های جداگانه نیست؛ وقتی می‌درخشه که بتونه در شکل‌گیری ایده، معماری محصول، تجربه کاربری، طراحی رابط و پیاده‌سازی فنی نقش واقعی داشته باشه. جذاب‌ترین محیط‌های کاری براش **استارتاپ‌های تکنولوژی‌محور، تیم‌های محصول بین‌المللی و استودیوهای خلاق دیجیتال** هستن—جاهایی که خلاقیت و استانداردهای مهندسی کنار هم جدی گرفته می‌شن.`,
     actions: [
@@ -297,23 +300,18 @@ She's completely transparent about her workflow: AI assisted with ~30% of coding
       'مهارت', 'تکنولوژی', 'استک', 'ری‌اکت', 'ری اکت', 'نکست', 'تایپ‌اسکریپت', 'تلویند', 'تری', 'ویت', 'دات نت', 'دات‌نت', 'ابزار',
     ],
     sourceLabel: 'Technical Practice · 04 Pillars',
-    en: `Zar organizes her stack across **4 focused pillars**:
-
-- **Core Interface:** React, Next.js, TypeScript, Tailwind CSS (plus JavaScript ES6+, Hooks, Context API, typed reducers).
-- **Creative Experience:** Three.js, GSAP, Motion, Rive *(learning)*, Blender (plus React Three Fiber, Lenis, Canvas API, Web Audio).
-- **Engineering:** Vite, GitHub Actions, Playwright *(in progress)*, Vitest *(in progress)*, Lighthouse — alongside .NET *(junior)*, Node.js, PostgreSQL, PHP, REST/GraphQL APIs, Docker, Clean Architecture, SOLID, debugging, and testing.
-- **Intelligence:** OpenAI API, Vercel AI SDK, RAG (plus pgvector embeddings, streaming UX, and evaluation checks).
-
-Click any node inside **Tech Stack** to see her honest experience level and real-world usage context.`,
-    fa: `استک فنی زهرا روی **۴ ستون مشخص** بنا شده:
-
-- **Core Interface:** React، Next.js، TypeScript و Tailwind CSS (در کنار معماری کامپوننت و state تایپ‌شده).
-- **Creative Experience:** Three.js، GSAP، Motion، Rive *(در حال یادگیری)* و Blender (به‌علاوه React Three Fiber، Lenis، Canvas API و Web Audio).
-- **Engineering:** Vite، GitHub Actions، Playwright *(در حال توسعه)*، Vitest *(در حال توسعه)* و Lighthouse — در کنار .NET *(سطح جونیور)*، Node.js، PostgreSQL، PHP، REST/GraphQL، Docker، معماری تمیز، تست و دیباگ.
-- **Intelligence:** OpenAI API، Vercel AI SDK و RAG (به‌همراه pgvector، استریم پاسخ‌ها و ارزیابی کیفیت).
-
-توی تب **Tech Stack** می‌تونی روی هر تکنولوژی کلیک کنی و سطح واقعی و کاربردش رو ببینی.`,
+    en: `Zar is **frontend-focused**, with full-stack delivery experience:\n\n- **Frontend:** React, TypeScript, JavaScript, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap, jQuery.\n- **Backend & data:** Node.js, PHP, Python, MySQL, REST APIs.\n- **Tools & practices:** Git, cPanel, responsive UI, API integration, debugging, manual testing & QA.\n- **Creative:** Three.js, GSAP, Motion, Blender.\n- **AI (in progress):** OpenAI API, Vercel AI SDK, RAG.\n- **Theoretical knowledge:** .NET, PostgreSQL, GraphQL, Docker, Clean Architecture, SOLID, OWASP.`,
+    fa: `تمرکز زهرا روی **فرانت‌اند**ه و تجربه‌ی تحویل فول‌استک هم داره:\n\n- **فرانت‌اند:** React، TypeScript، JavaScript، Next.js، HTML5، CSS3، Tailwind CSS، Bootstrap، jQuery.\n- **بک‌اند و دیتا:** Node.js، PHP، Python، MySQL، REST API.\n- **ابزار و روش کار:** Git، cPanel، رابط واکنش‌گرا، اتصال API، دیباگ، تست دستی و QA.\n- **خلاقانه:** Three.js، GSAP، Motion، Blender.\n- **هوش مصنوعی (در حال توسعه):** OpenAI API، Vercel AI SDK، RAG.\n- **آشنایی تئوری:** .NET، PostgreSQL، GraphQL، Docker، معماری تمیز، SOLID، OWASP.`,
     actions: [{ label: 'Open Tech Stack', moduleId: 'tech-stack' }],
+  },
+  {
+    id: 'work-history',
+    topic: 'Work Experience',
+    keywords: ['work experience', 'work history', 'job', 'employer', 'bluff', 'blood', 'game', 'aseman', 'intern', 'سابقه کار', 'کجا کار', 'کارآموزی', 'آسمان', 'بازی'],
+    sourceLabel: 'Experience · Work History',
+    en: `- **Bluff or Blood** (startup, Nov 2026 – present): sole developer of an unreleased multiplayer browser game (React + Node.js). Core gameplay is done.\n- **Keymode** (Oct – Nov 2026): storefront, admin panel and order management for a client's online bookstore; about 50% of the API endpoints, PHP, MySQL, checkout and cPanel deployment.\n- **Self-employed** (2024 – 2026): portfolio and e-commerce websites, plus marketing for her own business.\n- **Aseman Software Group** (2023 – 2024): from intern to web developer, and project coordination.`,
+    fa: `- **Bluff or Blood** (استارتاپ، نوامبر ۲۰۲۶ تا الان): تنها توسعه‌دهنده‌ی یک بازی مرورگری چندنفره‌ی منتشرنشده (React و Node.js). گیم‌پلی اصلی کامل شده.\n- **Keymode** (اکتبر تا نوامبر ۲۰۲۶): فروشگاه، پنل ادمین و مدیریت سفارش کتابفروشی آنلاین یک مشتری؛ حدود ۵۰٪ از APIها، PHP، MySQL، پرداخت و استقرار روی cPanel.\n- **خوداشتغال** (۲۰۲۴ تا ۲۰۲۶): وب‌سایت‌های پورتفولیو و فروشگاهی و مارکتینگ کسب‌وکار خودش.\n- **گروه نرم‌افزاری آسمان** (۲۰۲۳ تا ۲۰۲۴): از کارآموزی تا توسعه‌دهنده‌ی وب و هماهنگی پروژه.`,
+    actions: [{ label: 'Open Profile', moduleId: 'profile' }],
   },
   {
     id: 'education',
@@ -323,8 +321,8 @@ Click any node inside **Tech Stack** to see her honest experience level and real
       'تحصیلات', 'دانشگاه', 'رشته', 'مدرک', 'مهندسی کامپیوتر', 'مشهد', 'درس', 'آزاد',
     ],
     sourceLabel: 'Academic Record · IAUM',
-    en: `Zar is pursuing her **B.Sc. in Computer Engineering (Artificial Intelligence)** at Islamic Azad University, Mashhad (**IAUM**, 2023 – Present). Her coursework builds strong engineering foundations—data structures, algorithms, OOP, SOLID principles, design patterns, relational databases, and AI—which connect directly to her full-stack and RAG engineering work.`,
-    fa: `زهرا دانشجوی **کارشناسی مهندسی کامپیوتر (گرایش هوش مصنوعی)** در **دانشگاه آزاد اسلامی مشهد (IAUM)** هست (۲۰۲۳ تا الان). مبانی آکادمیکش شامل ساختمان داده، الگوریتم، شی‌ءگرایی، اصول SOLID، دیزاین پترن‌ها، پایگاه داده و هوش مصنوعی میشه که مستقیم توی معماری وب و پروژه‌های RAGش به کار می‌گیره.`,
+    en: `Zar is pursuing her **B.Sc. in Computer Engineering (Artificial Intelligence)** at Islamic Azad University, Mashhad (**IAUM**, expected graduation 2027). Her coursework builds strong engineering foundations—data structures, algorithms, OOP, SOLID principles, design patterns, relational databases, and AI—which connect directly to her full-stack and RAG engineering work.`,
+    fa: `زهرا دانشجوی **کارشناسی مهندسی کامپیوتر (گرایش هوش مصنوعی)** در **دانشگاه آزاد اسلامی مشهد (IAUM)** هست (فارغ‌التحصیلی مورد انتظار ۲۰۲۷). مبانی آکادمیکش شامل ساختمان داده، الگوریتم، شی‌ءگرایی، اصول SOLID، دیزاین پترن‌ها، پایگاه داده و هوش مصنوعی میشه که مستقیم توی معماری وب و پروژه‌های RAGش به کار می‌گیره.`,
     actions: [{ label: 'View Academic Record', moduleId: 'about' }],
   },
   {
@@ -341,7 +339,7 @@ Click any node inside **Tech Stack** to see her honest experience level and real
 - **Language:** Native Persian & **B2 English**—comfortable in daily standups, technical discussions, and documentation.
 
 **Direct & Portfolio Links:**
-- **Email:** zahraqhorbanian204@gmail.com
+- **Email:** zahraghorbanian204@gmail.com
 - **GitHub:** github.com/zarghn
 - **LinkedIn:** linkedin.com/in/zarghn
 - **Behance:** behance.net/zarghn
@@ -356,7 +354,7 @@ You can also grab her 1-page ATS **CV (PDF)** inside the **Profile** window.`,
 - **زبان:** فارسی (مادری) و **انگلیسی B2**—کاملاً آماده جلسات تیمی، گفتگوهای فنی و مستندسازی.
 
 **لینک‌های ارتباطی و پورتفولیو:**
-- **ایمیل:** zahraqhorbanian204@gmail.com
+- **ایمیل:** zahraghorbanian204@gmail.com
 - **گیت‌هاب:** github.com/zarghn
 - **لینکدین:** linkedin.com/in/zarghn
 - **بیهنس:** behance.net/zarghn

@@ -109,7 +109,7 @@ export function AboutView({ onOpenModule }: AboutViewProps) {
 
           <p className="text-[13px] text-[#e2eaee]/80">Current academic path</p>
           <span className="font-mono text-[10.5px] tracking-[0.08em] text-[#9eb0b9]">
-            2023 — PRESENT / IN PROGRESS
+            EXPECTED GRADUATION · 2027
           </span>
         </aside>
       </section>

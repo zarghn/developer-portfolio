@@ -111,7 +111,7 @@ export function ProfileView({ onOpenModule }: ProfileViewProps) {
                 PRIMARY DISCIPLINE
               </span>
               <strong className="mt-1 block text-xs font-semibold text-[#eef3f5]">
-                CREATIVE FULL-STACK ENGINEERING
+                FULL-STACK WEB DEVELOPMENT
               </strong>
             </div>
           </div>
@@ -191,7 +191,7 @@ export function ProfileView({ onOpenModule }: ProfileViewProps) {
                 ROLE
               </span>
               <strong className="mt-1 block text-xs font-semibold text-[#eef3f5]">
-                CREATIVE FULL-STACK
+                FULL-STACK WEB
               </strong>
             </div>
             <div className="lab-subcard rounded-lg p-2.5">

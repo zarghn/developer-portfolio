@@ -5,7 +5,7 @@ import type { ModuleId } from '../../types/portfolio';
 import { ModuleRail } from './ModuleRail';
 
 const WINDOW_META: Record<ModuleId, { title: string; subtitle: string }> = {
-  profile: { title: 'Zahra Qorbany', subtitle: 'HOST PROFILE · CREATIVE FULL-STACK ENGINEER' },
+  profile: { title: 'Zahra Qorbany', subtitle: 'HOST PROFILE · FULL-STACK WEB DEVELOPER' },
   projects: { title: 'Selected Projects', subtitle: 'SEVEN PROJECTS · SELECTED WORK ARCHIVE' },
   'tech-stack': { title: 'Technical Practice', subtitle: 'CORE · CREATIVE · ENGINEERING · INTELLIGENCE' },
   about: { title: 'About & Contact', subtitle: 'ABOUT · PROFESSIONAL INTERESTS · CHANNELS' },

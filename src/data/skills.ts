@@ -20,7 +20,7 @@ export const skillDomains: SkillDomain[] = [
       ],
       [
         'Design-to-code UX fluency',
-        '~5 years across UX and graphic design help translate Figma files and visual direction directly into crisp, accessible front ends.',
+        'A background in visual design and UX helps translate Figma files and visual direction directly into crisp, accessible front ends.',
       ],
     ],
     skills: [
@@ -33,6 +33,9 @@ export const skillDomains: SkillDomain[] = [
       { name: 'useReducer State', level: 'Project experience' },
       { name: 'Responsive UI & Accessibility', level: 'Production' },
       { name: 'Design Systems & CSS Tokens', level: 'Production' },
+      { name: 'HTML5 & CSS3', level: 'Production' },
+      { name: 'Bootstrap', level: 'Project experience' },
+      { name: 'jQuery', level: 'Project experience' },
     ],
     concepts: [
       'Component Architecture',
@@ -105,7 +108,7 @@ export const skillDomains: SkillDomain[] = [
       ],
       [
         'Full-stack backend & databases',
-        'Built PHP endpoints and relational database admin modules on KEYMODE, plus Node.js, PostgreSQL, and REST/GraphQL APIs.',
+        'Built REST endpoints, PHP backend logic, MySQL integration and admin modules on KEYMODE.',
       ],
       [
         'Computer Engineering foundations',
@@ -118,15 +121,21 @@ export const skillDomains: SkillDomain[] = [
       { name: 'Playwright', level: 'In progress' },
       { name: 'Vitest', level: 'In progress' },
       { name: 'Lighthouse', level: 'Project experience' },
-      { name: '.NET', level: 'Junior' },
-      { name: 'Node.js', level: 'Working knowledge' },
-      { name: 'PostgreSQL', level: 'Working knowledge' },
+      { name: '.NET', level: 'Theory' },
+      { name: 'Node.js', level: 'Project experience' },
+      { name: 'PostgreSQL', level: 'Theory' },
+      { name: 'MySQL', level: 'Project experience' },
+      { name: 'Python', level: 'Working knowledge' },
+      { name: 'Git', level: 'Production' },
+      { name: 'cPanel Deployment', level: 'Production' },
+      { name: 'Manual Testing & QA', level: 'Production' },
       { name: 'PHP', level: 'Production' },
-      { name: 'REST & GraphQL APIs', level: 'Project experience' },
-      { name: 'Docker', level: 'Working knowledge' },
-      { name: 'Clean Architecture & SOLID', level: 'Core foundation' },
+      { name: 'REST APIs', level: 'Project experience' },
+      { name: 'GraphQL', level: 'Theory' },
+      { name: 'Docker', level: 'Theory' },
+      { name: 'Clean Architecture & SOLID', level: 'Theory' },
       { name: 'Debugging & Root-Cause Analysis', level: 'Production' },
-      { name: 'OWASP Security Basics', level: 'Working knowledge' },
+      { name: 'OWASP Security Basics', level: 'Theory' },
     ],
     concepts: [
       'CI/CD Automation',
@@ -210,10 +219,9 @@ export const engineeringKnowledge: KnowledgeTrack[] = [
   {
     name: 'Database & Backend',
     items: [
-      'PostgreSQL & pgvector',
       'SQL & Relational Modeling',
-      '.NET (Junior)',
-      'Node.js / Express / NestJS',
+      'MySQL',
+      'Node.js & REST APIs',
       'PHP & Admin Tooling',
       'Indexing & Relationships',
     ],
@@ -223,10 +231,13 @@ export const engineeringKnowledge: KnowledgeTrack[] = [
     items: [
       'Git & GitHub Actions',
       'Vite & Production Bundling',
-      'Docker',
-      'OWASP Security Basics',
-      'cPanel & Cloud Readiness',
+      'cPanel Hosting & Deployment',
+      'Scrum-based Delivery',
     ],
+  },
+  {
+    name: 'Theoretical Knowledge',
+    items: ['.NET', 'PostgreSQL', 'GraphQL', 'Docker', 'Clean Architecture & SOLID', 'OWASP Security Basics', 'Express & NestJS'],
   },
   {
     name: 'Product, UX & Visual Craft',
@@ -251,9 +262,9 @@ export function levelToSegments(level: SkillLevel): number {
     case 'Core foundation':
     case 'Project experience':
       return 4;
-    case 'Junior':
     case 'Working knowledge':
       return 3;
+    case 'Theory':
     case 'In progress':
     case 'Learning':
       return 2;
@@ -318,8 +329,32 @@ const SKILL_NOTES: Record<string, { summary: string; tags: string[] }> = {
     tags: ['Web Vitals', 'Accessibility', 'Performance'],
   },
   '.net': {
-    summary: 'Junior-level .NET backend development—building structured APIs, business logic, and relational data layers.',
-    tags: ['Junior', 'Backend', 'APIs'],
+    summary: 'Theoretical knowledge of .NET backend concepts; not yet used in a shipped project.',
+    tags: ['Theory', 'Backend'],
+  },
+  postgresql: {
+    summary: 'Theoretical knowledge, being applied in the in-progress AI Knowledge Workspace.',
+    tags: ['Theory', 'Databases'],
+  },
+  graphql: {
+    summary: 'Theoretical knowledge of GraphQL schemas and queries.',
+    tags: ['Theory', 'APIs'],
+  },
+  docker: {
+    summary: 'Theoretical knowledge of containers and images.',
+    tags: ['Theory', 'DevOps'],
+  },
+  'clean architecture & solid': {
+    summary: 'Theoretical grounding from Computer Engineering studies.',
+    tags: ['Theory', 'Design'],
+  },
+  'owasp security basics': {
+    summary: 'Theoretical knowledge of common web security risks.',
+    tags: ['Theory', 'Security'],
+  },
+  mysql: {
+    summary: 'MySQL integration behind a client bookstore: storefront, admin panel and orders.',
+    tags: ['SQL', 'Client work'],
   },
   'openai api': {
     summary: 'Integrating chat completions, embeddings, and streaming responses with structured prompts and guardrails.',

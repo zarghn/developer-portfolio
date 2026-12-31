@@ -5,16 +5,18 @@ export const profileData: ProfileData = {
   firstName: 'Zahra',
   lastName: 'Qorbany',
   handle: 'Zar',
-  title: 'Creative Full-Stack Engineer',
+  title: 'Full-Stack Web Developer',
   motto: "I build what doesn't exist yet.",
-  specialization: 'Engineering × Design × Product × Creative Technology',
+  specialization: 'Frontend-Focused · React, TypeScript, Node.js',
   introduction:
-    "I don't just build websites—I turn ideas into digital experiences. I'm a Computer Engineering (AI) student, Full-Stack Developer, and multidisciplinary creative with ~5 years around visual communication, UX/UI, and digital products. I work across the full product lifecycle—shaping concepts, designing interfaces, architecting code, optimizing 3D web performance, and shipping maintainable applications.",
-  education: 'B.Sc. in Computer Engineering (AI) · IAUM',
+    "Frontend-focused full-stack developer building web applications with React, TypeScript, Next.js, Node.js, PHP and MySQL. Hands-on experience delivering a client e-commerce platform, from storefront and admin panel to API endpoints and deployment, with a background in visual design and UX.",
+  education: 'B.Sc. in Computer Engineering (AI) · IAUM · Expected 2027',
   portraitUrl: './images/portrait.webp',
   cvUrl: './resume/Zahra-Qorbany-CV.pdf',
   focusAreas: [
-    'Full-Stack Engineering',
+    'Frontend Engineering',
+    'Full-Stack Delivery',
+    'UX & Visual Design',
     'Creative & 3D Web',
     'Product & UX Craft',
     'Performance Optimization',
@@ -29,33 +31,39 @@ export const profileData: ProfileData = {
   ],
   experience: [
     {
-      kicker: 'ONLINE BOOKSTORE · 3-PERSON PRODUCT TEAM',
-      role: 'Full-Stack Developer — KEYMODE LIVE',
+      kicker: 'NOV 2026 — PRESENT · STARTUP',
+      role: 'Full-Stack Developer (Solo) — Bluff or Blood',
       wide: true,
       bullets: [
-        'Built the storefront in React and Tailwind CSS with Three.js, GSAP, and Lenis motion, balancing visual polish with real-device usability.',
-        'Worked on PHP backend endpoints connected to the database and expanded database-driven admin interfaces (users, header/content).',
-        'Performed frontend and backend functional testing, debugged purchase/checkout flows, refined UI/UX edge cases, and handled deployment via cPanel.',
+        'Sole developer of an unreleased multiplayer browser game, covering the React frontend and Node.js backend.',
+        'Completed the core gameplay; now working on final rules, in-game economy and release preparation.',
       ],
     },
     {
-      kicker: 'INDEPENDENT & CLIENT WEB DEVELOPMENT',
-      role: 'Web Developer — Storefronts, Apps & Interactive Experiences',
+      kicker: 'OCT 2026 — NOV 2026 · ONLINE BOOKSTORE',
+      role: 'Full-Stack Web Developer — Keymode',
       wide: true,
-      summary:
-        'Designed and built responsive business websites, storefronts, and interactive web applications—spanning concept, UI design, implementation, testing, and post-release refinement.',
+      bullets: [
+        'Built React storefront flows, admin panel features and order management for a client’s online bookstore and library.',
+        'Implemented about 50% of the API endpoints; contributed to PHP backend logic, MySQL integration and checkout/payment workflows.',
+        'Configured cPanel hosting and deployment; handled testing, debugging and delivery.',
+      ],
     },
     {
-      kicker: '~5 YEARS · VISUAL COMMUNICATION & PRODUCT',
-      role: 'Graphic Design, UI/UX & Digital Marketing',
-      summary:
-        'Worked across branding, graphic design, UX/UI, and digital marketing—treating design as an engineering advantage that removes handoff friction.',
+      kicker: '2024 — 2026 · SELF-EMPLOYED',
+      role: 'Independent Web Developer & Marketing',
+      summary: 'Built portfolio and e-commerce websites, and handled marketing for my own business.',
     },
     {
-      kicker: 'EDUCATION · 2023 — PRESENT',
+      kicker: '2023 — 2024 · ASEMAN SOFTWARE GROUP',
+      role: 'Web Developer & Project Coordinator',
+      summary:
+        'Progressed from intern to web developer (JavaScript, HTML5, CSS3, Bootstrap, jQuery). Turned client requirements into tasks, tracked progress, supported Scrum-based delivery, client handover and manual QA.',
+    },
+    {
+      kicker: 'EDUCATION · EXPECTED 2027',
       role: 'B.Sc. in Computer Engineering (Artificial Intelligence)',
-      summary:
-        'Islamic Azad University, Mashhad (IAUM). Strong academic grounding in data structures, algorithms, OOP, SOLID principles, design patterns, databases, and AI.',
+      summary: 'Islamic Azad University, Mashhad (IAUM). Languages: Persian (native), English (B2).',
     },
   ],
   channels: [
@@ -98,8 +106,8 @@ export const profileData: ProfileData = {
       id: 'email',
       label: 'Email',
       kind: 'direct',
-      value: 'zahraqhorbanian204@gmail.com',
-      href: 'mailto:zahraqhorbanian204@gmail.com',
+      value: 'zahraghorbanian204@gmail.com',
+      href: 'mailto:zahraghorbanian204@gmail.com',
     },
     {
       id: 'phone',

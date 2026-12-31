@@ -106,8 +106,8 @@ export const projectsData: ProjectRecord[] = [
     description:
       'The production version of the KEYMODE bookstore, delivered by a three-person team: a React and Tailwind CSS storefront with Three.js, GSAP, and Lenis motion on a PHP backend with a database and admin panel.',
     contribution:
-      'Three-person product team. Built the storefront, developed PHP backend endpoints connected to the database, expanded admin management modules (users, header/content), debugged checkout/purchase flows and UI/UX edge cases, and handled deployment.',
-    technologies: ['React', 'PHP', 'Three.js', 'GSAP', 'Lenis', 'Tailwind CSS', 'Database', 'cPanel'],
+      'Three-person product team. Built the storefront, implemented about 50% of the API endpoints, contributed to PHP backend logic and MySQL integration, built order management, expanded admin management modules (users, header/content), debugged checkout/purchase flows and UI/UX edge cases, and handled deployment.',
+    technologies: ['React', 'PHP', 'Three.js', 'GSAP', 'Lenis', 'Tailwind CSS', 'MySQL', 'cPanel'],
     coverImage: './images/projects/keymode-live-cover.jpg',
     gallery: [
       './images/projects/keymode-live-1.jpg',
