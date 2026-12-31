@@ -10,7 +10,7 @@ const FILTERS: { key: ProjectFilter; label: string }[] = [
   { key: 'ai', label: 'AI / RAG' },
   { key: 'product', label: 'Product' },
   { key: 'web', label: 'Web' },
-  { key: 'creative', label: 'Creative / 3D' },
+  { key: 'creative', label: 'Interactive' },
 ];
 
 interface ProjectsViewProps {

@@ -20,7 +20,7 @@ export const skillDomains: SkillDomain[] = [
       ],
       [
         'Design-to-code UX fluency',
-        'A background in visual design and UX helps translate Figma files and visual direction directly into crisp, accessible front ends.',
+        'Translating Figma files directly into crisp, accessible front ends.',
       ],
     ],
     skills: [
@@ -51,7 +51,7 @@ export const skillDomains: SkillDomain[] = [
   {
     id: 'creative',
     code: 'CX',
-    name: 'Creative Experience',
+    name: 'Interactive UI',
     evidence: [
       [
         'Interactive Three.js & WebGL worlds',
@@ -60,10 +60,6 @@ export const skillDomains: SkillDomain[] = [
       [
         'Choreographed motion & micro-interactions',
         'Combined GSAP, Motion, and Lenis across storefronts and experimental web apps while respecting reduced-motion preferences.',
-      ],
-      [
-        '3D modeling & interactive assets',
-        'Prepared 3D objects, camera reels, and interactive assets in Blender alongside exploring Rive state-machine animations.',
       ],
       [
         'Procedural graphics & audio',
@@ -75,7 +71,6 @@ export const skillDomains: SkillDomain[] = [
       { name: 'GSAP', level: 'Production' },
       { name: 'Motion', level: 'Project experience' },
       { name: 'Rive', level: 'Learning' },
-      { name: 'Blender', level: 'Production' },
       { name: 'Lenis', level: 'Production' },
       { name: 'React Three Fiber', level: 'Working knowledge' },
       { name: 'Raycasting & GPU Cleanup', level: 'Project experience' },
@@ -90,7 +85,6 @@ export const skillDomains: SkillDomain[] = [
       'Interactive Raycasting',
       'GPU Memory Management',
       'Procedural Graphics',
-      '3D Asset Optimization',
     ],
   },
   {
@@ -118,8 +112,8 @@ export const skillDomains: SkillDomain[] = [
     skills: [
       { name: 'Vite', level: 'Production' },
       { name: 'GitHub Actions', level: 'Project experience' },
-      { name: 'Playwright', level: 'In progress' },
-      { name: 'Vitest', level: 'In progress' },
+      { name: 'Playwright', level: 'Project experience' },
+      { name: 'Vitest', level: 'Project experience' },
       { name: 'Lighthouse', level: 'Project experience' },
       { name: '.NET', level: 'Theory' },
       { name: 'Node.js', level: 'Project experience' },
@@ -240,13 +234,10 @@ export const engineeringKnowledge: KnowledgeTrack[] = [
     items: ['.NET', 'PostgreSQL', 'GraphQL', 'Docker', 'Clean Architecture & SOLID', 'OWASP Security Basics', 'Express & NestJS'],
   },
   {
-    name: 'Product, UX & Visual Craft',
+    name: 'Product & UX',
     items: [
       'UI/UX Design & Review',
       'Figma to Production Code',
-      'Motion & Interactive Design',
-      'Digital & Traditional Painting',
-      'Photography & Art Direction',
     ],
   },
   {
@@ -318,11 +309,11 @@ const SKILL_NOTES: Record<string, { summary: string; tags: string[] }> = {
   },
   playwright: {
     summary: 'End-to-end browser tests verifying critical user flows, navigation, and modal interactions.',
-    tags: ['E2E testing', 'Reliability', 'In progress'],
+    tags: ['E2E testing', 'Reliability', 'QA'],
   },
   vitest: {
     summary: 'Fast TypeScript unit tests validating core logic, reducers, and retrieval scoring.',
-    tags: ['Unit tests', 'Vite-native', 'In progress'],
+    tags: ['Unit tests', 'Vite-native', 'TypeScript'],
   },
   lighthouse: {
     summary: 'Auditing Core Web Vitals, accessibility, and frame-time budgets before release.',

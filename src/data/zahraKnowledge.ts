@@ -24,8 +24,8 @@ Identity & Positioning:
   - "I don't just build websites. I turn ideas into digital experiences."
   - "I build what doesn't exist yet."
 - Philosophy: Build things that work beautifully, look exceptional, and leave an impression. She doesn't see design, engineering, and user experience as separate disciplines—she sees them as interconnected parts of one product lifecycle (understanding the problem, shaping the concept, designing the experience, implementing, testing, and refining).
-- Background: Computer Engineering student specializing in Artificial Intelligence at Islamic Azad University, Mashhad (IAUM, expected graduation 2027), with a background in visual design and UX.
-- Work history: Full-Stack Developer (solo) on Bluff or Blood, a startup's unreleased multiplayer browser game with a React frontend and Node.js backend (Nov 2026 – present); Full-Stack Web Developer at Keymode, a client's online bookstore and library (Oct – Nov 2026); Independent Web Developer & Marketing, self-employed (2024 – 2026); Web Developer & Project Coordinator at Aseman Software Group, from intern to web developer (2023 – 2024).
+- Background: Computer Engineering student specializing in Artificial Intelligence at Islamic Azad University, Mashhad (IAUM, expected graduation 2027).
+- Work history: Full-Stack Developer (solo) on Bluff or Blood, a startup's unreleased online 3D multiplayer bluffing game with a Three.js web client and a server-authoritative Node.js engine for 2–4 players (SSE, 36 automated tests, 1v1 mode complete, 4-player client in progress; Nov 2026 – present); Full-Stack Web Developer at Keymode, a client's online bookstore and library (Oct – Nov 2026); Independent Web Developer & Marketing, self-employed (2024 – 2026); Web Developer & Project Coordinator at Aseman Software Group, from intern to web developer (2023 – 2024).
 
 Career Direction & Ideal Teams:
 - Primary direction: Full-Stack Web Development (frontend-focused), Creative Development, and Product Engineering.
@@ -44,10 +44,9 @@ Personality & Collaboration Style:
 - Loves learning unfamiliar technologies and dislikes copying generic templates.
 
 Personality Outside Work:
-- Deeply into visual arts, cinema, music, and digital world-building.
+- Deeply into cinema, music, and storytelling.
 - Music taste: Alternative Rock, Metal, and Post-Hardcore — favorite bands include Bad Omens, Architects, Linkin Park, and Bring Me The Horizon.
 - Cinema & storytelling: Drawn to complex storytelling, psychological narratives, and visually distinct worlds. Westworld is one of her all-time favorite series and captures how she views the intersection of technology, creativity, and human experience.
-- Creative hobbies: Digital painting, traditional hand painting, photography, and Blender 3D modeling/environments.
 - Ideal project: One that blurs the boundary between technology and art.
 
 Availability, Time Zones & Communication:
@@ -73,8 +72,8 @@ Projects & Creative Worlds:
 
 Tech Stack Pillars:
 - Core Interface: React, Next.js, TypeScript, Tailwind CSS.
-- Creative Experience: Three.js, GSAP, Motion, Rive (learning), Blender (plus React Three Fiber, Lenis).
-- Engineering: Vite, GitHub Actions, Playwright (in progress), Vitest (in progress), Lighthouse (plus Node.js, PHP, MySQL, Python, REST APIs, Git, cPanel, manual testing).
+- Interactive UI: GSAP, Motion, Three.js, Rive (learning).
+- Engineering: Vite, GitHub Actions, Playwright, Vitest, Lighthouse (plus Node.js, PHP, MySQL, Python, REST APIs, Git, cPanel, manual testing).
 - Frontend also includes HTML5, CSS3, Bootstrap and jQuery.
 - Theoretical knowledge only, never present as hands-on experience: .NET, PostgreSQL, GraphQL, Docker, Clean Architecture, SOLID, OWASP, Express, NestJS.
 - Intelligence: OpenAI API, Vercel AI SDK, RAG (plus pgvector embeddings, streaming, evaluation checks).
@@ -82,8 +81,6 @@ Tech Stack Pillars:
 Links & Contact:
 - GitHub: https://github.com/zarghn
 - LinkedIn: https://www.linkedin.com/in/zarghn
-- Behance: https://www.behance.net/zarghn
-- Pinterest: https://www.pinterest.com/zarghnn
 - Telegram: https://t.me/zar_ghn1 (@zar_ghn1)
 - Email: zahraghorbanian204@gmail.com
 - Phone: +98 905 810 4747
@@ -100,10 +97,10 @@ export const KNOWLEDGE_ENTRIES: KnowledgeEntry[] = [
     sourceLabel: 'Host Profile · Record ZQ-001',
     en: `**Zahra Qorbany (Zar)** is a **frontend-focused Full-Stack Web Developer** working with **React, TypeScript and Node.js**. Her personal motto captures her energy best: **"I build what doesn't exist yet."**
 
-She has a background in visual design and UX, and studies **Computer Engineering (AI)** at IAUM (expected 2027). Rather than treating design and code as separate lanes, she thinks across the entire product lifecycle—shaping concepts, designing experiences, architecting solutions, testing, and refining them until they feel genuinely memorable.`,
+She studies **Computer Engineering (AI)** at IAUM (expected 2027). Rather than treating design and code as separate lanes, she thinks across the entire product lifecycle—shaping concepts, designing experiences, architecting solutions, testing, and refining them until they feel genuinely memorable.`,
     fa: `**زهرا قربانی (Zar)** یک **Full-Stack Web Developer با تمرکز روی فرانت‌اند** هست که با **React، TypeScript و Node.js** کار می‌کنه. شعاری که دقیقاً روحیه‌ش رو نشون میده اینه: **«I build what doesn't exist yet.»**
 
-پیش‌زمینه‌ی طراحی بصری و UX داره و دانشجوی **مهندسی کامپیوتر (هوش مصنوعی)** در دانشگاه آزاد مشهده (فارغ‌التحصیلی مورد انتظار ۲۰۲۷). برای زهرا طراحی و برنامه‌نویسی دو دنیای جدا نیستن—از شکل‌گیری ایده و طراحی تجربه کاربری تا معماری، پیاده‌سازی، تست و بهینه‌سازی رو یکپارچه می‌بینه.`,
+دانشجوی **مهندسی کامپیوتر (هوش مصنوعی)** در دانشگاه آزاد مشهده (فارغ‌التحصیلی مورد انتظار ۲۰۲۷). برای زهرا طراحی و برنامه‌نویسی دو دنیای جدا نیستن—از شکل‌گیری ایده و طراحی تجربه کاربری تا معماری، پیاده‌سازی، تست و بهینه‌سازی رو یکپارچه می‌بینه.`,
     actions: [
       { label: 'Open Profile', moduleId: 'profile' },
       { label: 'About & Contact', moduleId: 'about' },
@@ -171,22 +168,20 @@ She holds high standards for visual polish, UX, code structure, and performance,
     topic: 'Outside Work: Music, Cinema, Art & Hobbies',
     keywords: [
       'music', 'band', 'bands', 'rock', 'metal', 'post-hardcore', 'bad omens', 'architects', 'linkin park', 'bring me the horizon', 'bmth', 'song', 'playlist',
-      'hobby', 'hobbies', 'free time', 'fun', 'outside work', 'personal', 'cinema', 'movie', 'series', 'tv', 'westworld', 'painting', 'art', 'photography', 'blender',
-      'موسیقی', 'موزیک', 'آهنگ', 'گروه', 'متال', 'راک', 'لینکین پارک', 'بد اومنز', 'تفریح', 'خارج از کار', 'علاقه', 'علاقه‌مندی', 'سینما', 'فیلم', 'سریال', 'وست ورد', 'نقاشی', 'هنر', 'عکاسی', 'بلندر', 'فان',
+      'hobby', 'hobbies', 'free time', 'fun', 'outside work', 'personal', 'cinema', 'movie', 'series', 'tv', 'westworld',
+      'موسیقی', 'موزیک', 'آهنگ', 'گروه', 'متال', 'راک', 'لینکین پارک', 'بد اومنز', 'تفریح', 'خارج از کار', 'علاقه', 'علاقه‌مندی', 'سینما', 'فیلم', 'سریال', 'وست ورد', 'فان',
     ],
     sourceLabel: 'Beyond Engineering · Music, Cinema & Art',
-    en: `Outside software engineering, Zar lives and breathes **visual arts, cinema, music, and digital world-building**:
+    en: `Outside software engineering, Zar lives and breathes **cinema, music, and storytelling**:
 
 - **Music taste:** Heavy and atmospheric—**Alternative Rock, Metal, and Post-Hardcore**, with bands like **Bad Omens**, **Architects**, **Linkin Park**, and **Bring Me The Horizon**.
 - **Cinema & storytelling:** She loves psychological narratives and visually iconic worlds. **Westworld** is one of her all-time favorites—and probably the best window into how she thinks about technology, creativity, and human experience.
-- **Visual craft:** **Digital painting**, **traditional hand painting**, **photography**, and **3D environment modeling in Blender**.
 
 Her dream project? Anything that **blurs the boundary between technology and art**.`,
-    fa: `خارج از دنیای کدنویسی، زهرا دنیای خیلی غنی و جذابی در **هنرهای بصری، سینما، موسیقی و خلق دنیاهای دیجیتال** داره:
+    fa: `خارج از دنیای کدنویسی، زهرا دنیای خیلی غنی و جذابی در **سینما، موسیقی و داستان‌پردازی** داره:
 
 - **سلیقه موسیقی:** طرفدار فضای **Alternative Rock، Metal و Post-Hardcore**—با گروه‌هایی مثل **Bad Omens**، **Architects**، **Linkin Park** و **Bring Me The Horizon**.
 - **سینما و داستان:** عاشق روایت‌های پیچیده، فضای روان‌شناختی و دنیاهای بصری قدرتمنده. **Westworld** یکی از محبوب‌ترین آثارشه و دقیقاً نگاهش به تقاطع تکنولوژی، خلاقیت و تجربه انسانی رو نشون میده.
-- **هنر و ساخت:** **نقاشی دیجیتال و دستی**، **عکاسی** و **ساخت محیط‌های سه‌بعدی در Blender** بخش جدی علایقش هستن.
 
 ایده‌آل‌ترین پروژه برای زهرا پروژه‌ایه که **مرز بین تکنولوژی و هنر رو کمرنگ کنه**.`,
     actions: [
@@ -198,8 +193,8 @@ Her dream project? Anything that **blurs the boundary between technology and art
     id: 'creative-worlds',
     topic: 'Four Cinematic Portfolio Worlds',
     keywords: [
-      'worlds', 'four worlds', 'hannibal', 'severance', 'squid', 'squid game', 'delos', 'multidisciplinary', 'behance', 'pinterest',
-      'چهار دنیا', 'دنیاها', 'هنیبال', 'سورنس', 'اسکواد', 'بیهنس', 'پینترست', 'گرافیک',
+      'worlds', 'four worlds', 'hannibal', 'severance', 'squid', 'squid game', 'delos', 'multidisciplinary', 
+      'چهار دنیا', 'دنیاها', 'هنیبال', 'سورنس', 'اسکواد', 
     ],
     sourceLabel: 'Creative Universe · 4 Worlds',
     en: `Zar's broader personal portfolio is built as **four independent creative worlds**, each inspired by a cinematic universe:
@@ -300,8 +295,8 @@ She's completely transparent about her workflow: AI assisted with ~30% of coding
       'مهارت', 'تکنولوژی', 'استک', 'ری‌اکت', 'ری اکت', 'نکست', 'تایپ‌اسکریپت', 'تلویند', 'تری', 'ویت', 'دات نت', 'دات‌نت', 'ابزار',
     ],
     sourceLabel: 'Technical Practice · 04 Pillars',
-    en: `Zar is **frontend-focused**, with full-stack delivery experience:\n\n- **Frontend:** React, TypeScript, JavaScript, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap, jQuery.\n- **Backend & data:** Node.js, PHP, Python, MySQL, REST APIs.\n- **Tools & practices:** Git, cPanel, responsive UI, API integration, debugging, manual testing & QA.\n- **Creative:** Three.js, GSAP, Motion, Blender.\n- **AI (in progress):** OpenAI API, Vercel AI SDK, RAG.\n- **Theoretical knowledge:** .NET, PostgreSQL, GraphQL, Docker, Clean Architecture, SOLID, OWASP.`,
-    fa: `تمرکز زهرا روی **فرانت‌اند**ه و تجربه‌ی تحویل فول‌استک هم داره:\n\n- **فرانت‌اند:** React، TypeScript، JavaScript، Next.js، HTML5، CSS3، Tailwind CSS، Bootstrap، jQuery.\n- **بک‌اند و دیتا:** Node.js، PHP، Python، MySQL، REST API.\n- **ابزار و روش کار:** Git، cPanel، رابط واکنش‌گرا، اتصال API، دیباگ، تست دستی و QA.\n- **خلاقانه:** Three.js، GSAP، Motion، Blender.\n- **هوش مصنوعی (در حال توسعه):** OpenAI API، Vercel AI SDK، RAG.\n- **آشنایی تئوری:** .NET، PostgreSQL، GraphQL، Docker، معماری تمیز، SOLID، OWASP.`,
+    en: `Zar is **frontend-focused**, with full-stack delivery experience:\n\n- **Frontend:** React, TypeScript, JavaScript, Next.js, HTML5, CSS3, Tailwind CSS, Bootstrap, jQuery.\n- **Backend & data:** Node.js, PHP, Python, MySQL, REST APIs.\n- **Tools & practices:** Git, cPanel, responsive UI, API integration, debugging, manual testing & QA.\n- **Interactive UI:** GSAP, Motion, Three.js.\n- **AI (in progress):** OpenAI API, Vercel AI SDK, RAG.\n- **Theoretical knowledge:** .NET, PostgreSQL, GraphQL, Docker, Clean Architecture, SOLID, OWASP.`,
+    fa: `تمرکز زهرا روی **فرانت‌اند**ه و تجربه‌ی تحویل فول‌استک هم داره:\n\n- **فرانت‌اند:** React، TypeScript، JavaScript، Next.js، HTML5، CSS3، Tailwind CSS، Bootstrap، jQuery.\n- **بک‌اند و دیتا:** Node.js، PHP، Python، MySQL، REST API.\n- **ابزار و روش کار:** Git، cPanel، رابط واکنش‌گرا، اتصال API، دیباگ، تست دستی و QA.\n- **رابط تعاملی:** GSAP، Motion، Three.js.\n- **هوش مصنوعی (در حال توسعه):** OpenAI API، Vercel AI SDK، RAG.\n- **آشنایی تئوری:** .NET، PostgreSQL، GraphQL، Docker، معماری تمیز، SOLID، OWASP.`,
     actions: [{ label: 'Open Tech Stack', moduleId: 'tech-stack' }],
   },
   {
@@ -309,8 +304,8 @@ She's completely transparent about her workflow: AI assisted with ~30% of coding
     topic: 'Work Experience',
     keywords: ['work experience', 'work history', 'job', 'employer', 'bluff', 'blood', 'game', 'aseman', 'intern', 'سابقه کار', 'کجا کار', 'کارآموزی', 'آسمان', 'بازی'],
     sourceLabel: 'Experience · Work History',
-    en: `- **Bluff or Blood** (startup, Nov 2026 – present): sole developer of an unreleased multiplayer browser game (React + Node.js). Core gameplay is done.\n- **Keymode** (Oct – Nov 2026): storefront, admin panel and order management for a client's online bookstore; about 50% of the API endpoints, PHP, MySQL, checkout and cPanel deployment.\n- **Self-employed** (2024 – 2026): portfolio and e-commerce websites, plus marketing for her own business.\n- **Aseman Software Group** (2023 – 2024): from intern to web developer, and project coordination.`,
-    fa: `- **Bluff or Blood** (استارتاپ، نوامبر ۲۰۲۶ تا الان): تنها توسعه‌دهنده‌ی یک بازی مرورگری چندنفره‌ی منتشرنشده (React و Node.js). گیم‌پلی اصلی کامل شده.\n- **Keymode** (اکتبر تا نوامبر ۲۰۲۶): فروشگاه، پنل ادمین و مدیریت سفارش کتابفروشی آنلاین یک مشتری؛ حدود ۵۰٪ از APIها، PHP، MySQL، پرداخت و استقرار روی cPanel.\n- **خوداشتغال** (۲۰۲۴ تا ۲۰۲۶): وب‌سایت‌های پورتفولیو و فروشگاهی و مارکتینگ کسب‌وکار خودش.\n- **گروه نرم‌افزاری آسمان** (۲۰۲۳ تا ۲۰۲۴): از کارآموزی تا توسعه‌دهنده‌ی وب و هماهنگی پروژه.`,
+    en: `- **Bluff or Blood** (startup, Nov 2026 – present): sole developer of an unreleased online 3D multiplayer bluffing game (Three.js + Node.js). The 1v1 mode is done; the 4-player client is in progress.\n- **Keymode** (Oct – Nov 2026): storefront, admin panel and order management for a client's online bookstore; about 50% of the API endpoints, PHP, MySQL, checkout and cPanel deployment.\n- **Self-employed** (2024 – 2026): portfolio and e-commerce websites, plus marketing for her own business.\n- **Aseman Software Group** (2023 – 2024): from intern to web developer, and project coordination.`,
+    fa: `- **Bluff or Blood** (استارتاپ، نوامبر ۲۰۲۶ تا الان): تنها توسعه‌دهنده‌ی یک بازی آنلاین سه‌بعدی و چندنفره‌ی منتشرنشده (Three.js و Node.js). حالت ۱ به ۱ کامل شده و کلاینت ۴ نفره در حال ساخته.\n- **Keymode** (اکتبر تا نوامبر ۲۰۲۶): فروشگاه، پنل ادمین و مدیریت سفارش کتابفروشی آنلاین یک مشتری؛ حدود ۵۰٪ از APIها، PHP، MySQL، پرداخت و استقرار روی cPanel.\n- **خوداشتغال** (۲۰۲۴ تا ۲۰۲۶): وب‌سایت‌های پورتفولیو و فروشگاهی و مارکتینگ کسب‌وکار خودش.\n- **گروه نرم‌افزاری آسمان** (۲۰۲۳ تا ۲۰۲۴): از کارآموزی تا توسعه‌دهنده‌ی وب و هماهنگی پروژه.`,
     actions: [{ label: 'Open Profile', moduleId: 'profile' }],
   },
   {
@@ -329,7 +324,7 @@ She's completely transparent about her workflow: AI assisted with ~30% of coding
     id: 'availability-contact',
     topic: 'Remote Availability, Time Zones, Links & CV',
     keywords: [
-      'hire', 'hiring', 'contact', 'email', 'phone', 'telegram', 'linkedin', 'github', 'behance', 'pinterest', 'cv', 'resume', 'remote', 'freelance', 'part-time', 'full-time', 'timezone', 'time zone', 'overlap', 'europe', 'america', 'english', 'available', 'reach', 'links',
+      'hire', 'hiring', 'contact', 'email', 'phone', 'telegram', 'linkedin', 'github', 'cv', 'resume', 'remote', 'freelance', 'part-time', 'full-time', 'timezone', 'time zone', 'overlap', 'europe', 'america', 'english', 'available', 'reach', 'links',
       'تماس', 'ارتباط', 'ایمیل', 'شماره', 'تلگرام', 'لینکدین', 'گیت‌هاب', 'رزومه', 'همکاری', 'استخدام', 'ریموت', 'فریلنس', 'پارت تایم', 'فول تایم', 'ساعت کاری', 'اروپا', 'آمریکا', 'انگلیسی', 'لینک', 'قرارداد',
     ],
     sourceLabel: 'Connection Routing · Direct & Portfolio Links',
@@ -342,8 +337,6 @@ She's completely transparent about her workflow: AI assisted with ~30% of coding
 - **Email:** zahraghorbanian204@gmail.com
 - **GitHub:** github.com/zarghn
 - **LinkedIn:** linkedin.com/in/zarghn
-- **Behance:** behance.net/zarghn
-- **Pinterest:** pinterest.com/zarghnn
 - **Telegram:** @zar_ghn1
 - **Phone:** +98 905 810 4747
 
@@ -357,8 +350,6 @@ You can also grab her 1-page ATS **CV (PDF)** inside the **Profile** window.`,
 - **ایمیل:** zahraghorbanian204@gmail.com
 - **گیت‌هاب:** github.com/zarghn
 - **لینکدین:** linkedin.com/in/zarghn
-- **بیهنس:** behance.net/zarghn
-- **پینترست:** pinterest.com/zarghnn
 - **تلگرام:** @zar_ghn1
 - **تلفن:** +98 905 810 4747
 

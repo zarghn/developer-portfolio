@@ -37,7 +37,7 @@ describe('Zar portfolio AI companion memory', () => {
 
     const remoteRes = buildLocalRagResponse('Is she available for remote European time zones?');
     expect(remoteRes.content).toContain('European');
-    expect(remoteRes.content).toContain('behance.net/zarghn');
+    expect(remoteRes.content).toContain('linkedin.com/in/zarghn');
   });
 
   it('only emits valid project IDs in assistant quick actions', () => {

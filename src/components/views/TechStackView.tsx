@@ -22,6 +22,7 @@ const DOMAIN_ICONS = [Code2, Box, Cpu, Sparkles];
 export function TechStackView() {
   const [domainIdx, setDomainIdx] = useState(0);
   const [skillIdx, setSkillIdx] = useState(0);
+  const [openTracks, setOpenTracks] = useState<number[]>([0]);
 
   const activeDomain = skillDomains[domainIdx];
   const activeSkill = activeDomain.skills[skillIdx] ?? activeDomain.skills[0];
@@ -287,42 +288,63 @@ export function TechStackView() {
           kicker="03 / ENGINEERING KNOWLEDGE"
           title="Engineering knowledge"
           description="Software engineering foundations, delivery tooling and ongoing tracks."
-          badge="06 TRACKS"
+          badge={`0${engineeringKnowledge.length} TRACKS`}
         />
         <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-2">
-          {engineeringKnowledge.map((track, idx) => (
-            <details
-              key={track.name}
-              open={idx < 2}
-              className="lab-surface group overflow-hidden rounded-xl"
-            >
-              <summary className="flex list-none items-center gap-3 p-4 select-none">
-                <span className="font-mono text-[11px] text-[#9eb0b9]">0{idx + 1}</span>
-                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-[#7fc8d6]/30 bg-[#7fc8d6]/8 text-[#7fc8d6]">
-                  {idx === 0 ? <Database className="h-4 w-4" /> : <Layers className="h-4 w-4" />}
-                </span>
-                <div className="min-w-0 flex-1">
-                  <strong className="block text-[14.5px] font-semibold text-[#eef3f5]">
-                    {track.name}
-                  </strong>
-                  <span className="font-mono text-[10.5px] text-[#9eb0b9]">
-                    {track.items.length} TOPICS
-                  </span>
-                </div>
-                <ChevronRight className="h-4 w-4 text-[#9eb0b9] transition-transform group-open:rotate-90" />
-              </summary>
-              <div className="grid grid-cols-2 gap-2 px-4 pb-4">
-                {track.items.map((item, k) => (
-                  <span
-                    key={item}
-                    className="lab-subcard flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-xs text-[#dce6ea]"
+          {[0, 1].map((column) => (
+            <div key={column} className="contents md:flex md:flex-col md:gap-3">
+              {engineeringKnowledge.map((track, idx) => {
+                if (idx % 2 !== column) return null;
+                const isOpen = openTracks.includes(idx);
+                return (
+                  <div
+                    key={track.name}
+                    style={{ order: idx }}
+                    className={`lab-surface acc overflow-hidden rounded-xl ${isOpen ? 'acc-open' : ''}`}
                   >
-                    <span className="font-mono text-[10px] text-[#7fc8d6]">0{k + 1}</span>
-                    {item}
-                  </span>
-                ))}
-              </div>
-            </details>
+                    <button
+                      type="button"
+                      aria-expanded={isOpen}
+                      onClick={() =>
+                        setOpenTracks((open) =>
+                          open.includes(idx) ? open.filter((i) => i !== idx) : [...open, idx],
+                        )
+                      }
+                      className="flex w-full items-center gap-3 p-4 text-left select-none"
+                    >
+                      <span className="font-mono text-[11px] text-[#9eb0b9]">0{idx + 1}</span>
+                      <span className="acc-icon grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-[#7fc8d6]/30 bg-[#7fc8d6]/8 text-[#7fc8d6]">
+                        {idx === 0 ? <Database className="h-4 w-4" /> : <Layers className="h-4 w-4" />}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <strong className="block text-[14.5px] font-semibold text-[#eef3f5]">
+                          {track.name}
+                        </strong>
+                        <span className="font-mono text-[10.5px] text-[#9eb0b9]">
+                          {track.items.length} TOPICS
+                        </span>
+                      </span>
+                      <ChevronRight className="acc-chevron h-4 w-4 text-[#9eb0b9]" />
+                    </button>
+                    <div className="acc-body">
+                      <div className="min-h-0 overflow-hidden">
+                        <div className="grid grid-cols-1 gap-2 px-4 pb-4 sm:grid-cols-2">
+                          {track.items.map((item, k) => (
+                            <span
+                              key={item}
+                              className="lab-subcard flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-xs text-[#dce6ea]"
+                            >
+                              <span className="font-mono text-[10px] text-[#7fc8d6]">0{k + 1}</span>
+                              {item}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           ))}
         </div>
       </section>

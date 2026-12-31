@@ -194,3 +194,26 @@ div:has(> img[src*="ai-knowledge-cover"])::after {
 @media (prefers-reduced-motion: reduce) { div:has(> img[src*="ai-knowledge-cover"])::after { animation: none; } }
 div:has(> img[src*="ai-knowledge-cover"]) > span:last-of-type,
 :is(article, section):has(img[src*="ai-knowledge-cover"]) span[class*="text-amber-200"] { display: none; }
+
+/* ui-motion: accordion, hover and reveal */
+.acc-body { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s; }
+.acc-open .acc-body { grid-template-rows: 1fr; visibility: visible; }
+.acc-chevron { transition: rotate 0.3s ease; }
+.acc-open .acc-chevron { rotate: 90deg; }
+.acc > button:hover .acc-icon { background: rgba(127, 200, 214, 0.2); box-shadow: 0 0 18px rgba(127, 200, 214, 0.3); }
+.acc-icon { transition: background-color 0.25s ease, box-shadow 0.25s ease; }
+.window-scroll .lab-surface { transition: border-color 0.25s ease, box-shadow 0.3s ease, translate 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s ease; }
+.window-scroll .lab-surface:hover { border-color: rgba(127, 200, 214, 0.42); box-shadow: 0 16px 36px rgba(0, 0, 0, 0.34), 0 0 24px rgba(127, 200, 214, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.1); }
+.window-scroll .lab-subcard { transition: border-color 0.2s ease, background-color 0.2s ease, translate 0.2s ease; }
+.window-scroll .lab-subcard:hover { border-color: rgba(127, 200, 214, 0.5); background-color: rgba(127, 200, 214, 0.09); }
+@media (hover: hover) {
+  .window-scroll article.lab-surface:hover, .window-scroll .acc:hover { translate: 0 -3px; }
+  .window-scroll .lab-subcard:hover { translate: 0 -2px; }
+  .window-scroll button:not(.acc > button):active { scale: 0.98; }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .window-scroll .lab-surface { animation: ui-reveal linear both; animation-timeline: view(); animation-range: entry 0px entry 140px; }
+    @keyframes ui-reveal { from { opacity: 0.15; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  }
+}

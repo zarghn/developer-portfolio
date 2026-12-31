@@ -74,7 +74,7 @@ export function AboutView({ onOpenModule }: AboutViewProps) {
 
           <div className="mt-6 flex items-center gap-2 border-t border-white/12 pt-3.5 font-mono text-[11px] tracking-[0.08em] text-[#9eb0b9]">
             <Layers className="h-3.5 w-3.5 text-[#7fc8d6]" />
-            ENGINEERING × DESIGN × PRODUCT × CREATIVE TECH
+            REACT × TYPESCRIPT × NODE.JS
           </div>
         </div>
 
@@ -119,7 +119,7 @@ export function AboutView({ onOpenModule }: AboutViewProps) {
         <SectionHeading
           kicker="01 / INTEREST MATRIX"
           title="Professional interests"
-          description="Five areas connected through creative technology."
+          description="Five areas of focus."
           badge="PERSONNEL MAP"
         />
 
@@ -167,7 +167,7 @@ export function AboutView({ onOpenModule }: AboutViewProps) {
               0{profileData.interests.length} ACTIVE DOMAINS
             </strong>
             <p className="text-xs leading-relaxed text-[#e2eaee]/80">
-              Five connected fields across software, design, interaction and real-time 3D web.
+              Five connected fields across software, APIs, data and testing.
             </p>
             <div aria-hidden="true" className="mt-1 flex h-4 items-end gap-1">
               {[8, 13, 16, 10, 14].map((h, i) => (

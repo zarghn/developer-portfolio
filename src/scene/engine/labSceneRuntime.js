@@ -3842,22 +3842,22 @@ function t9(zq){
   n.strokeStyle="rgba(207,216,215,.035)";n.lineWidth=1;for(let x=0;x<1800;x+=60){n.beginPath();n.moveTo(x,70);n.lineTo(x,970);n.stroke()}for(let y=70;y<970;y+=60){n.beginPath();n.moveTo(0,y);n.lineTo(1800,y);n.stroke()}
   n.fillStyle="#22292b";n.fillRect(0,0,1800,70);n.fillStyle="rgba(232,237,235,.24)";n.fillRect(0,69,1800,1);
   n.fillStyle="#c5b08e";n.beginPath();n.arc(42,35,5,0,Math.PI*2);n.fill();n.font="600 21px ui-monospace, monospace";n.fillStyle="#e8ece8";n.fillText("DELOS  /  PERSONNEL RECORD",68,43);
-  n.textAlign="right";n.font="500 17px ui-monospace, monospace";n.fillStyle="#aeb8b8";n.fillText("ZQ—001     •     CREATIVE DIVISION     •     01 / 04",1750,43);n.textAlign="left";
-  n.fillStyle="#c5b08e";n.font="600 23px ui-monospace, monospace";n.fillText("HOST PROFILE  /  CREATIVE TECHNOLOGY",94,145);
+  n.textAlign="right";n.font="500 17px ui-monospace, monospace";n.fillStyle="#aeb8b8";n.fillText("ZQ—001     •     WEB DIVISION     •     01 / 04",1750,43);n.textAlign="left";
+  n.fillStyle="#c5b08e";n.font="600 23px ui-monospace, monospace";n.fillText("HOST PROFILE  /  WEB DEVELOPMENT",94,145);
   n.fillStyle="#f0f2ee";n.font='500 112px "Segoe UI", Arial, sans-serif';n.fillText("Zahra Qorbany",88,300);
   n.fillStyle="#c5b08e";n.fillRect(94,342,112,5);
   n.fillStyle="#f0f2ee";n.font='650 52px "Segoe UI", Arial, sans-serif';n.fillText("FULL-STACK DEVELOPER",94,430);
-  n.fillStyle="#c9d1cf";n.font='500 30px "Segoe UI", Arial, sans-serif';n.fillText("Engineering × Design × Product × Creative Tech",96,486);
+  n.fillStyle="#c9d1cf";n.font='500 30px "Segoe UI", Arial, sans-serif';n.fillText("React  ×  TypeScript  ×  Node.js",96,486);
   n.fillStyle="#b6c0bd";n.font='400 27px "Segoe UI", Arial, sans-serif';n.fillText("I don't just build websites. I turn ideas into",96,552);n.fillText("digital experiences. — I build what doesn't exist yet.",96,592);
   // Portrait / identity instrument: intentionally strong at the distant preview scale.
   _i(n,1270,132,410,510,6);n.fillStyle="rgba(5,9,11,.58)";n.fill();n.strokeStyle="rgba(222,229,226,.34)";n.lineWidth=2;n.stroke();
   
   if(zq){const sc=Math.max(410/zq.naturalWidth,510/zq.naturalHeight);const sw=410/sc,sh=510/sc;const sy=(zq.naturalHeight-sh)*.28;n.save();_i(n,1270,132,410,510,6);n.clip();n.drawImage(zq,0,sy,zq.naturalWidth,sh,1270,132,410,510);n.restore();n.strokeStyle="rgba(222,229,226,.34)";n.lineWidth=2;_i(n,1270,132,410,510,6);n.stroke();n.fillStyle="rgba(5,9,11,.55)";n.fillRect(1270,132,410,44);}n.fillStyle="#b9c3c2";n.font="600 18px ui-monospace, monospace";n.textAlign="left";n.fillText("IDENTITY FRAME / 001",1290,160);
   n.fillStyle="#c5b08e";n.font="600 20px ui-monospace, monospace";n.fillText("CORE PRACTICE",94,710);
-  const focus=[{i:"01",a:"FULL-STACK",b:"ARCHITECTURE"},{i:"02",a:"PRODUCTION",b:"& API SYSTEMS"},{i:"03",a:"MODERN AI",b:"& 3D WEB"}];
+  const focus=[{i:"01",a:"FULL-STACK",b:"ARCHITECTURE"},{i:"02",a:"PRODUCTION",b:"& API SYSTEMS"},{i:"03",a:"MODERN AI",b:"& RAG"}];
   focus.forEach((v,j)=>{let x=94+j*365;_i(n,x,742,342,112,5);n.fillStyle="rgba(232,237,235,.05)";n.fill();n.strokeStyle="rgba(211,222,219,.28)";n.lineWidth=1.3;n.stroke();n.fillStyle="#c5b08e";n.font="600 18px ui-monospace, monospace";n.fillText(v.i,x+18,773);n.fillStyle="#e1e6e3";n.font="650 27px ui-monospace, monospace";n.fillText(v.a,x+18,816);n.fillStyle="#aeb9b8";n.font="500 19px ui-monospace, monospace";n.fillText(v.b,x+18,844)});
   _i(n,1270,700,410,154,5);n.fillStyle="rgba(197,176,142,.09)";n.fill();n.strokeStyle="rgba(197,176,142,.5)";n.stroke();n.fillStyle="#e9ece8";n.font="650 25px ui-monospace, monospace";n.fillText("OPEN PERSONNEL FILE",1300,760);n.fillStyle="#c5b08e";n.font="500 22px ui-monospace, monospace";n.fillText("CLICK DISPLAY  ↗",1300,808);
-  n.fillStyle="#9aa6a6";n.font="500 16px ui-monospace, monospace";n.fillText("ZQ  /  CREATIVE TECHNOLOGY",94,936);n.textAlign="right";n.fillText("IDENTITY  •  ENGINEERING  •  EXPERIENCE",1750,936);n.textAlign="left";
+  n.fillStyle="#9aa6a6";n.font="500 16px ui-monospace, monospace";n.fillText("ZQ  /  WEB DEVELOPMENT",94,936);n.textAlign="right";n.fillText("IDENTITY  •  ENGINEERING  •  EXPERIENCE",1750,936);n.textAlign="left";
   const h=new ne(t);h.colorSpace=Z0;h.anisotropy=Re;return h
 }
 function n9(){
@@ -3869,10 +3869,10 @@ function n9(){
   n.fillStyle="#eef0ec";n.font='650 60px "Segoe UI", Arial, sans-serif';n.fillText("System map",34,198);
   n.fillStyle="#aeb9b8";n.font="500 20px ui-monospace, monospace";n.fillText("04 PILLARS  /  42 NODES",38,240);
   _i(n,32,280,602,150,6);n.fillStyle="rgba(225,232,228,.045)";n.fill();n.strokeStyle="rgba(214,223,220,.28)";n.stroke();
-  n.fillStyle="#e9ece8";n.font='650 94px "Segoe UI", Arial, sans-serif';n.fillText("51",54,390);n.fillStyle="#aeb9b8";n.font="600 20px ui-monospace, monospace";n.fillText("TECHNOLOGY",178,354);n.fillText("NODES",178,386);n.fillStyle="#c5b08e";n.font="500 16px ui-monospace, monospace";n.fillText("SELECT A DISCIPLINE TO EXPLORE",178,412);
+  n.fillStyle="#e9ece8";n.font='650 94px "Segoe UI", Arial, sans-serif';n.fillText("50",54,390);n.fillStyle="#aeb9b8";n.font="600 20px ui-monospace, monospace";n.fillText("TECHNOLOGY",178,354);n.fillText("NODES",178,386);n.fillStyle="#c5b08e";n.font="500 16px ui-monospace, monospace";n.fillText("SELECT A DISCIPLINE TO EXPLORE",178,412);
   const groups=[
     {id:"UI",no:"01",name:"CORE",sub:"INTERFACE",count:"12",line:"REACT · NEXT.JS · TS · TAILWIND",accent:"#c5b08e"},
-    {id:"CX",no:"02",name:"CREATIVE",sub:"EXPERIENCE",count:"10",line:"THREE.JS · GSAP · MOTION · RIVE · BLENDER",accent:"#d4d8d2"},
+    {id:"CX",no:"02",name:"INTERACTIVE",sub:"UI",count:"09",line:"MOTION · GSAP · THREE.JS · RIVE",accent:"#d4d8d2"},
     {id:"EN",no:"03",name:"ENGINEERING",sub:"& QUALITY",count:"20",line:"NODE.JS · PHP · MYSQL · VITE",accent:"#b7c2bf"},
     {id:"AI",no:"04",name:"INTELLIGENCE",sub:"& RAG",count:"09",line:"OPENAI API · VERCEL AI SDK · RAG",accent:"#c5b08e"}
   ];
@@ -3900,9 +3900,9 @@ function i9(){
   n.fillStyle="#e9ece8";n.font='650 52px "Segoe UI", Arial, sans-serif';n.fillText("2023",58,614);n.textAlign="right";n.fillText("NOW",590,614);n.textAlign="left";
   n.fillStyle="#aeb9b8";n.font="500 16px ui-monospace, monospace";n.fillText("STARTED",58,642);n.textAlign="right";n.fillText("IN PROGRESS",590,642);n.textAlign="left";
   n.fillStyle="#c5b08e";n.font="600 20px ui-monospace, monospace";n.fillText("PROFESSIONAL INTERESTS",36,750);n.fillStyle="#aeb9b8";n.font="500 16px ui-monospace, monospace";n.fillText("FIVE CONNECTED FIELDS",36,782);
-  const interests=[{i:"SE",a:"SOFTWARE ENGINEERING"},{i:"AI",a:"MODERN AI & RAG SYSTEMS"},{i:"IS",a:"INTERACTIVE SYSTEMS"},{i:"DP",a:"DIGITAL PRODUCT DEVELOPMENT"},{i:"3D",a:"3D WEB EXPERIENCES"}];
+  const interests=[{i:"SE",a:"SOFTWARE ENGINEERING"},{i:"AI",a:"MODERN AI & RAG SYSTEMS"},{i:"IS",a:"APIS & DATA"},{i:"DP",a:"DIGITAL PRODUCT DEVELOPMENT"},{i:"QA",a:"TESTING & RELIABILITY"}];
   interests.forEach((r,j)=>{let y=820+j*132;_i(n,32,y,602,108,5);n.fillStyle="rgba(225,232,228,.04)";n.fill();n.strokeStyle="rgba(205,216,212,.22)";n.stroke();n.fillStyle="#c5b08e";n.font='650 31px "Segoe UI", Arial, sans-serif';n.fillText(r.i,54,y+66);n.fillStyle="#e1e6e3";n.font="600 19px ui-monospace, monospace";n.fillText(r.a,130,y+62)});
-  _i(n,32,1510,602,230,6);n.fillStyle="rgba(197,176,142,.055)";n.fill();n.strokeStyle="rgba(197,176,142,.38)";n.stroke();n.fillStyle="#c5b08e";n.font="600 18px ui-monospace, monospace";n.fillText("CONNECTION ROUTING",58,1556);n.fillStyle="#e9ece8";n.font='650 34px "Segoe UI", Arial, sans-serif';n.fillText("GET IN TOUCH",58,1618);n.fillStyle="#aeb9b8";n.font="500 17px ui-monospace, monospace";n.fillText("GITHUB · LINKEDIN · BEHANCE · PINTEREST",58,1662);n.fillText("TELEGRAM · EMAIL · PHONE · REMOTE READY",58,1692);n.fillStyle="#e9ece8";n.font="600 19px ui-monospace, monospace";n.fillText("OPEN ABOUT & CONTACT  →",58,1720);
+  _i(n,32,1510,602,230,6);n.fillStyle="rgba(197,176,142,.055)";n.fill();n.strokeStyle="rgba(197,176,142,.38)";n.stroke();n.fillStyle="#c5b08e";n.font="600 18px ui-monospace, monospace";n.fillText("CONNECTION ROUTING",58,1556);n.fillStyle="#e9ece8";n.font='650 34px "Segoe UI", Arial, sans-serif';n.fillText("GET IN TOUCH",58,1618);n.fillStyle="#aeb9b8";n.font="500 17px ui-monospace, monospace";n.fillText("GITHUB · LINKEDIN",58,1662);n.fillText("TELEGRAM · EMAIL · PHONE · REMOTE READY",58,1692);n.fillStyle="#e9ece8";n.font="600 19px ui-monospace, monospace";n.fillText("OPEN ABOUT & CONTACT  →",58,1720);
   n.fillStyle="#aeb9b8";n.font="500 14px ui-monospace, monospace";n.fillText("ACADEMIC RECORD  /  EXPECTED 2027",36,1790);
   const h=new ne(t);h.colorSpace=Z0;h.anisotropy=Re;return h
 }

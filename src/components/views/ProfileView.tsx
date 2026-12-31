@@ -255,7 +255,7 @@ export function ProfileView({ onOpenModule }: ProfileViewProps) {
         <SectionHeading
           kicker="CORE PRACTICE"
           title="Focus areas"
-          description="Five connected engineering focus areas linking architecture, product UX and real-time 3D web."
+          description="Five connected engineering focus areas."
           badge="05 CONNECTED NODES"
         />
         <div className="lab-surface overflow-hidden rounded-xl">

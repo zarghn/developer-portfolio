@@ -13,7 +13,6 @@ describe('Technical practice matrix', () => {
       'GSAP',
       'Motion',
       'Rive',
-      'Blender',
       '.NET',
       'Vite',
       'GitHub Actions',
